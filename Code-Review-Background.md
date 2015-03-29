@@ -35,4 +35,4 @@ hope that it will serve as a useful tool for the open source
 community, especially the [Python community](http://python.org)
 to which I am so indebted.
 
-  --Guido van Rossum, Python creator and Google employee
+  --Guido van Rossum, Python creator and (ex-)Google employee
