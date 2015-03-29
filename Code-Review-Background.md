@@ -4,7 +4,8 @@ In November 2006, I gave a public talk at Google about _Mondrian_,
 a web tool for
 [code review](http://en.wikipedia.org/wiki/Code_review) on the web
 that I was developing at Google, for Googlers.
-([Watch the video](http://www.youtube.com/watch?v=sMql3Di4Kgc).)
+([Watch the video](http://www.youtube.com/watch?v=sMql3Di4Kgc) or
+[read the slides](https://github.com/rietveld-codereview/rietveld/blob/wiki/Mondrian2006.pdf).)
 
 I've always hoped that I could release Mondrian as open source, but
 it was not to be: due to its popularity inside Google, it became more
