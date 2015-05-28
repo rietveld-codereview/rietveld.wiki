@@ -46,13 +46,13 @@ it to the URL under which your Rietveld instance is installed.
 
 In order for OAuth to work, you'll need to
 
- # Create a project on https://code.google.com/apis/console/.
- # Go down to the "API Access" tab and click "Create an OAuth2 Client ID"
- # On the "Branding Information" page, in "Product Name", make it clear that this is for your instance, for example by adding "codereview.appspot.com". The rest is optional, then click "Next".
- # Select type "Web application", for the "site" add the URL under which the Rietveld instance is installed and click "Create Client ID".
- # Make sure "Redirect URIs" is set to  "https://codereview.appspot.com/oauth2callback"
- # Copy the "Client ID" and "Client Secret" you just created.
- # Visit https://codereview.appspot.com/restricted/set-client-id-and-secret and add them to the application.
+ * Create a project on https://code.google.com/apis/console/.
+ * Go down to the "API Access" tab and click "Create an OAuth2 Client ID"
+ * On the "Branding Information" page, in "Product Name", make it clear that this is for your instance, for example by adding "codereview.appspot.com". The rest is optional, then click "Next".
+ * Select type "Web application", for the "site" add the URL under which the Rietveld instance is installed and click "Create Client ID".
+ * Make sure "Redirect URIs" is set to  "https://codereview.appspot.com/oauth2callback"
+ * Copy the "Client ID" and "Client Secret" you just created.
+ * Visit https://codereview.appspot.com/restricted/set-client-id-and-secret and add them to the application.
 
 A few other side notes:
 
