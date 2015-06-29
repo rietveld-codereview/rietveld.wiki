@@ -16,11 +16,11 @@ version control system.
 There are three ways to start a code review:
 
 1. Recommended way is to use a small command line utility
-[http://codereview.appspot.com/static/upload.py upload.py] (requires Python 2.5+ - no Python 3 yet). In `*`nix you may want to install it in your personal bin directory with mode 755.  This is by far the most convenient and versatile approach, because the utility is able to extract all required information automatically, and all you have to do is enter a brief message to be used as the subject line.  The utility prints the
+[upload.py](http://codereview.appspot.com/static/upload.py) (requires Python 2.5+ - no Python 3 yet). In `*`nix you may want to install it in your personal bin directory with mode 755.  This is by far the most convenient and versatile approach, because the utility is able to extract all required information automatically, and all you have to do is enter a brief message to be used as the subject line.  The utility prints the
 URL for your newly created issue.
 
 2. Upload a patch set to the web app using the
-[http://codereview.appspot.com/new Create Issue] form. Not recommended, because most contributors use `upload.py`, and its interface is supported better.
+[Create Issue](http://codereview.appspot.com/new) form. Not recommended, because most contributors use `upload.py`, and its interface is supported better.
 
 3. Let the web part of Rietveld fetch the patch set from another web server, for
 example the [Python issue tracker](http://bugs.python.org).
@@ -146,28 +146,3 @@ the owner of an issue can edit its subject, description, and list of
 reviewers, but anybody (even people not listed as reviewers) can add
 new comments to an issue.  Comments however cannot be entered
 anonymously; you must be logged in.
-
-# Using Code Reviews with Google Apps
-
-### How do I set up Google Code Reviews for my organization?
-
-Google Code Reviews is available to Google Apps customers as part of Labs for Google Apps.
-
-If you are an existing Google Apps customer, proceed to the [Google Solutions Marketplace](http://www.google.com/enterprise/marketplace/viewVendorListings?vendorId=1012), click 'Add It Now' and follow the instructions. When installing Google Code Reviews for your domain, you will be prompted to assign a custom URL for the service like 'cr.example.com'.
-
-If you are not currently using Google Apps [sign up](http://google.com/a go) before visiting the Solutions Marketplace.
-
-### Why should I use Google Code Reviews on my domain?
-
-Using Google Code Reviews on your domain allows you to do the following:
-host on a custom url for your domain, e.g. cr.example.com
-make code changes and comments entirely internal to your organization
-optionally allow outside parties to view your content, but not participate
-
-### How do I administer Google Code Reviews for my domain?
-
-Once installed, you can go to http://google.com/a/example.com/LabServiceSettings?appId=codereview to manage or remove the application.
-
-### I have private feedback for Google Code Reviews for Google Apps
-
-Please send your feedback to code-reviews-for-apps-feedback@groups.google.com
