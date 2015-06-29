@@ -5,15 +5,13 @@ _Summary: How to deploy Rietveld on App Engine._
 This page describes how to set up a custom instance of the codereview server.
 It's assumed that you've a already signed up for an [App Engine account](http://code.google.com/appengine/) and that you have [registered an application](http://code.google.com/appengine/docs/python/gettingstarted/uploading.html).
 
-Refer to "Using Code Reviews with Google Apps" if you are an Google Apps customer.
-
 To set up your own instance of the codereview server you'll need to following tools:
 
  * [Python 2.7](http://python.org)
  * [App Engine SDK](http://code.google.com/appengine/downloads.html)
  * Git
 
-### Getting the Sources 
+### Getting the Sources
 
 First you'll have to check out the current source from the project's Git repository:
 
@@ -60,7 +58,7 @@ A few other side notes:
  * You can click the "Team" tab on the left to add other Owners/Contributors to your Google APIs Project.
 
 
-#### Security 
+#### Security
 
 By default anyone can view issues on a Rietveld instance without logging in.
 To force uses to log in to view issues change
