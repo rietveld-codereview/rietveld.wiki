@@ -46,7 +46,7 @@ To submit, upload it to codereview.appspot.com using the
 
     upload.py -r albrecht.andi@googlemail.com --cc=codereview-list@googlegroups.com --send_mail  
 
-Make sure you're *subscribed* to [codereview-discuss](https://groups.google.com/forum/#forum/codereview-discuss) or else notification to group may bounce. If you're uploading a patch using the web based form, don't forget to use the Publish+Mail link on the issue page. To update your patch, use -i option with your issue number:
+Make sure you're *subscribed* to [codereview-list](https://groups.google.com/forum/#forum/codereview-list) or else notification to group may bounce. If you're uploading a patch using the web based form, don't forget to use the Publish+Mail link on the issue page. To update your patch, use -i option with your issue number:
 
     upload.py -i XXXXXX --send_mail
 
