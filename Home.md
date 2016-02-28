@@ -2,6 +2,7 @@ _Summary: Help for Rietveld, the code review web app at http://codereview.appspo
 
   * For background information on this project, see CodeReviewBackground.
   * For known bugs, see KnownBugs.
+  * For Google Apps questions, [CodeReviewHelp#Using_Code_Reviews_with_Google_Apps look here]
   * To contribute code, see [Contributing Contributing].
   * For help about keyboard shortcuts, hit '?'.
 
