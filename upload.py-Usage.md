@@ -57,7 +57,8 @@ against by using the '--rev' option.
 <dd>Do not save authentication cookies to local disk.</dd>
 <dt>--account_type=TYPE</dt>
 <dd>Override the default account type (defaults to '%default', valid choices are 'GOOGLE' and 'HOSTED').</dd>
-
+<dt>--oauth2</dt>
+<dd>Use OAuth 2.0 instead of a password.</dd>
 
 </dl>
 
