@@ -88,4 +88,4 @@ If you really don't want to use secure connections you need to change `MIDDLEWAR
         'codereview.middleware.PropagateExceptionMiddleware',
     )
 
-See also [Upgrading]
+See also [[Upgrading]]
