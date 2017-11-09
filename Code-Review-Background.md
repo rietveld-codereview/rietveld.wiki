@@ -17,7 +17,7 @@ the commercial revision control system most used at Google.
 This application is the next best thing: an code review tool for
 use with [Subversion](http://subversion.apache.org/),
 inspired by Mondrian and released as
-[open source](http://code.google.com/p/rietveld/).  Some of
+[open source](https://github.com/rietveld-codereview/rietveld).  Some of
 the code is even directly derived from Mondrian.
 
 The open source project has the code name _Rietveld_ in honor of
