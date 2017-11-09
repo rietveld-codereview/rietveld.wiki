@@ -15,7 +15,7 @@ and it remained limited to [Perforce](http://perforce.com),
 the commercial revision control system most used at Google.
 
 This application is the next best thing: an code review tool for
-use with [Subversion](http://subversion.tigris.org/),
+use with [Subversion](http://subversion.apache.org/),
 inspired by Mondrian and released as
 [open source](http://code.google.com/p/rietveld/).  Some of
 the code is even directly derived from Mondrian.
