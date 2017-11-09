@@ -85,4 +85,4 @@ function name of implementation in
 [views.py](https://github.com/rietveld-codereview/rietveld/blob/master/codereview/views.py).
 
 # Something's missing?
-Please contribute] it!
+Please [[contribute|Contributing]] it!
