@@ -1,9 +1,9 @@
 _Summary: Help for Rietveld, the code review web app at http://codereview.appspot.com._
 
-  * For background information on this project, see CodeReviewBackground.
-  * For known bugs, see KnownBugs.
-  * For Google Apps questions, [CodeReviewHelp#Using_Code_Reviews_with_Google_Apps look here]
-  * To contribute code, see [Contributing Contributing].
+  * For background information on this project, see [[Code-Review-Background]].
+  * For known bugs, see [[Known-Bugs]].
+  * For Google Apps questions, [[look here|Code-Review-Help#Using_Code_Reviews_with_Google_Apps]]
+  * To contribute code, see [[Contributing]].
   * For help about keyboard shortcuts, hit '?'.
 
 # Starting a Code Review
