@@ -1,3 +1,0 @@
-The migration from Google Code to Github happend on March, 29th 2015. For the migration the migration tool provided by the Google Code platform was used.
-
-When you're missing something or found something strange please post a message on the [mailing list](http://groups.google.com/group/codereview-discuss). In case it's about some kind of sensitive information you don't want to post on a public mailing list send a message to [andialbrecht](https://github.com/andialbrecht).
