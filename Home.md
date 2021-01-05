@@ -1,4 +1,4 @@
-_Summary: Help for Rietveld, the code review web app at http://codereview.appspot.com._
+_Summary: Help for Rietveld, the code review web app at https://codereview.appspot.com._
 
   * For background information on this project, see [[Code-Review-Background]].
   * For known bugs, see [[Known-Bugs]].
