@@ -6,6 +6,16 @@ _Summary: Help for Rietveld, the code review web app at https://codereview.appsp
   * To contribute code, see [[Contributing]].
   * For help about keyboard shortcuts, hit '?'.
 
+# WARNING: The Rietveld instance on App Engine may disappear!
+
+By Guido van Rossum (Rietveld's original creator).
+
+I keep receiving emails from Google indicating that I have to do some kind of work to keep it
+(and all my other App Engine apps) running. I don't speak their language any more, so I will just give up.
+Unless someone is interested in taking over ownership of this Rietveld instance, it will eventually disappear.
+
+Sorry.
+
 # Starting a Code Review
 
 A _patch set_ is a set of diffs relative to a specific revision of
