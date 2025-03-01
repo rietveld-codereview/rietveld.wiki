@@ -6,7 +6,7 @@ _Summary: Help for Rietveld, the code review web app at https://codereview.appsp
   * To contribute code, see [[Contributing]].
   * For help about keyboard shortcuts, hit '?'.
 
-# WARNING: The Rietveld instance on App Engine may disappear!
+# WARNING: The Rietveld server on App Engine may disappear!
 
 By Guido van Rossum (Rietveld's original creator).
 
